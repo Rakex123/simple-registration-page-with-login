@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional Account Portal</title>
+</head>
+<body bgcolor="#f4f4f4">
+    <center>
+        <nav><br><b><a href="#reg">Register</a> | <a href="#login">Login</a></b></nav>
+
+        <div id="reg">
+            <fieldset style="width: 400px; background: white; margin-top: 20px;">
+                <legend><h2>User Registration</h2></legend>
+                <form action="/submit-registration" method="POST">
+                    <table cellpadding="5">
+                        <tr><td align="right">Full Name:</td><td><input type="text" name="name" required></td></tr>
+                        <tr><td align="right">Username:</td><td><input type="text" name="user" required></td></tr>
+                        <tr><td align="right">Email:</td><td><input type="email" name="email" required></td></tr>
+                        <tr><td align="right">DOB:</td><td><input type="date" name="dob"></td></tr>
+                        <tr><td align="right">Gender:</td><td><input type="radio" name="g" value="m">M <input type="radio" name="g" value="f">F</td></tr>
+                        <tr><td align="right">Country:</td><td><select name="country"><option>USA</option><option>UK</option><option>India</option></select></td></tr>
+                        <tr><td align="right">Password:</td><td><input type="password" name="pw" minlength="8" required></td></tr>
+                        <tr><td align="right">Confirm PW:</td><td><input type="password" name="cpw" required></td></tr>
+                        <tr><td colspan="2" align="center"><input type="checkbox" required> Accept <a href="#">Terms of Service</a></td></tr>
+                        <tr><td colspan="2" align="center"><button type="submit">Create Account</button> <button type="reset">Reset</button></td></tr>
+                    </table>
+                </form>
+                <p>Already have an account? <a href="#login">Login</a></p>
+            </fieldset>
+        </div>
+
+        <div id="login">
+            <fieldset style="width: 400px; background: white; margin-top: 30px;">
+                <legend><h2>Secure Login</h2></legend>
+                <form action="/submit-login" method="POST">
+                    <table cellpadding="8">
+                        <tr><td align="right">User/Email:</td><td><input type="text" name="login_user" required></td></tr>
+                        <tr><td align="right">Password:</td><td><input type="password" name="login_pw" required></td></tr>
+                        <tr><td colspan="2" align="center"><input type="checkbox" name="rem"> Remember me</td></tr>
+                        <tr><td colspan="2" align="center"><button type="submit"><b>Sign In</b></button></td></tr>
+                        <tr><td colspan="2" align="center"><a href="#">Forgot password?</a></td></tr>
+                    </table>
+                </form>
+                <p>Don't have an account? <a href="#reg">Register here</a></p>
+            </fieldset>
+        </div>
+    </center>
+</body>
+</html>
